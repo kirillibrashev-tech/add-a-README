@@ -1,4 +1,4 @@
-.github/workflows/name: APK
+name: APK
 on: [push, workflow_dispatch]
 jobs:
   build:
